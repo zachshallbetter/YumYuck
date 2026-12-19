@@ -1,6 +1,8 @@
 # YumYuck
 
-A mobile-first web app for deciding what to eat for dinner by reacting to meal cards instead of stating a preference. It is also built as a controlled experiment: the app records a typed event ledger (`yumyuck_events`) of those reactions. The product and research goals are described in `reference/CompInt.md`.
+**Decide what to eat by reacting to meal cards.** The mobile-first app also records those choices in a typed event ledger for a controlled experiment.
+
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 ## Quick start
 
